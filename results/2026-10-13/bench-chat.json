@@ -1,0 +1,542 @@
+{
+  "prompt": "Write a short paragraph about the ocean.",
+  "max_tokens": 100,
+  "summary": [
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "median_seconds": 1.248,
+      "median_tokens_per_second": 80.2,
+      "min_tps": 66.9,
+      "max_tps": 103.0,
+      "tokens": "100-100"
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "median_seconds": 0.873,
+      "median_tokens_per_second": 114.7,
+      "min_tps": 101.5,
+      "max_tps": 129.9,
+      "tokens": "100-100"
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "median_seconds": 2.313,
+      "median_tokens_per_second": 42.0,
+      "min_tps": 40.4,
+      "max_tps": 43.1,
+      "tokens": "97-97"
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "median_seconds": 0.951,
+      "median_tokens_per_second": 82.0,
+      "min_tps": 69.5,
+      "max_tps": 91.6,
+      "tokens": "78-78"
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "median_seconds": 2.678,
+      "median_tokens_per_second": 35.1,
+      "min_tps": 31.9,
+      "max_tps": 36.2,
+      "tokens": "94-94"
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "median_seconds": 2.705,
+      "median_tokens_per_second": 34.8,
+      "min_tps": 33.4,
+      "max_tps": 35.3,
+      "tokens": "94-94"
+    }
+  ],
+  "runs": [
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting a diverse array of marine life. Its deep blue waters are home to countless species, from tiny plankton to majestic whales, all intricately connected within complex ecosystems. The ocean's waves, tides, and currents not only shape coastal landscapes but also influence weather patterns and global climate systems. Beyond its ecological importance, the ocean is",
+      "completion_tokens": 100,
+      "seconds": 1.495,
+      "tokens_per_second": 66.9
+    },
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting a diverse array of marine life. Its deep blue waters are home to countless species, from tiny plankton to majestic whales, and its waves have been a source of inspiration and wonder for humans throughout history. The ocean's currents, tides, and ecosystems are interconnected, creating a complex web of life that is both beautiful and",
+      "completion_tokens": 100,
+      "seconds": 1.084,
+      "tokens_per_second": 92.3
+    },
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting an incredible diversity of life. Its deep blue waters are home to countless species of fish, marine mammals, and plant life, all intricately connected in complex ecosystems. The ocean's waves and currents not only shape coastlines but also influence weather patterns and climate systems worldwide. Beyond its ecological importance, the ocean is a source of",
+      "completion_tokens": 100,
+      "seconds": 1.317,
+      "tokens_per_second": 76.0
+    },
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting a diverse array of marine life. Its depths are home to countless species, from tiny plankton to majestic whales, all intricately connected within complex ecosystems. The ocean's waves, tides, and currents not only shape coastal landscapes but also influence weather patterns and global climate systems. Its beauty is both breathtaking and humbling, reflecting the",
+      "completion_tokens": 100,
+      "seconds": 1.227,
+      "tokens_per_second": 81.5
+    },
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting a diverse array of marine life. Its deep blue waters are home to countless species, from tiny plankton to majestic whales, all intricately connected within complex ecosystems. The ocean's waves, tides, and currents not only shape coastal landscapes but also influence weather patterns and global climate systems. Beyond its ecological significance, the ocean is",
+      "completion_tokens": 100,
+      "seconds": 1.282,
+      "tokens_per_second": 78.0
+    },
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting a diverse array of marine life. Its deep blue waters are home to countless species, from tiny plankton to majestic whales, all interconnected in complex ecosystems. The ocean's waves, tides, and currents not only shape coastal landscapes but also influence weather patterns and global climate systems. Beyond its ecological significance, the ocean is a",
+      "completion_tokens": 100,
+      "seconds": 1.339,
+      "tokens_per_second": 74.7
+    },
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting an incredible diversity of life. Its deep blue waters are home to countless species of fish, marine mammals, and plant life, all of which interact in complex and delicate ecosystems. The ocean's waves and currents help distribute heat around the globe, influencing weather patterns and driving the planet's natural cycles. Despite its beauty and",
+      "completion_tokens": 100,
+      "seconds": 1.268,
+      "tokens_per_second": 78.9
+    },
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting a diverse array of marine life. Its deep blue waters are home to countless species, from tiny plankton to majestic whales, all interconnected in complex ecosystems. The ocean's waves, tides, and currents not only shape coastal landscapes but also influence weather patterns and global climate systems. Beyond its ecological importance, the ocean is a",
+      "completion_tokens": 100,
+      "seconds": 1.225,
+      "tokens_per_second": 81.6
+    },
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting a diverse array of marine life. Its deep blue waters are home to countless species, from tiny plankton to majestic whales, and its waves have shaped coastlines and influenced weather patterns for millennia. The ocean's beauty is both breathtaking and humbling, reflecting the delicate balance of ecosystems that thrive beneath its surface. As a source",
+      "completion_tokens": 100,
+      "seconds": 0.971,
+      "tokens_per_second": 103.0
+    },
+    {
+      "backend": "bedrock",
+      "label": "Amazon Bedrock",
+      "text": "The ocean is a vast and mysterious expanse that covers over 70% of the Earth's surface, playing a crucial role in regulating the planet's climate and supporting a diverse array of marine life. Its deep blue waters are home to countless species, from tiny plankton to majestic whales, all interconnected in complex ecosystems. The ocean's waves, tides, and currents not only shape coastal landscapes but also influence weather patterns and global climate systems. Beyond its ecological significance, the ocean is a",
+      "completion_tokens": 100,
+      "seconds": 1.225,
+      "tokens_per_second": 81.7
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.884,
+      "tokens_per_second": 113.1
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.828,
+      "tokens_per_second": 120.8
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.984,
+      "tokens_per_second": 101.6
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.985,
+      "tokens_per_second": 101.5
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.861,
+      "tokens_per_second": 116.2
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.902,
+      "tokens_per_second": 110.8
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.842,
+      "tokens_per_second": 118.8
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.782,
+      "tokens_per_second": 127.9
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.77,
+      "tokens_per_second": 129.9
+    },
+    {
+      "backend": "g6",
+      "label": "vLLM on EC2 g6 (L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. It is a dynamic ecosystem, teeming with incredible biodiversity, from the smallest plankton to the largest whales. The rhythmic sound of its waves provides a soothing soundtrack to the shore, while its deep, inky depths hold secrets of unexplored life and ancient geological history. The ocean is a powerful force, shaping our climate, influencing global weather patterns, and serving as a source of sustenance and wonder for humanity alike",
+      "completion_tokens": 100,
+      "seconds": 0.894,
+      "tokens_per_second": 111.9
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.4,
+      "tokens_per_second": 40.4
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.331,
+      "tokens_per_second": 41.6
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.303,
+      "tokens_per_second": 42.1
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.287,
+      "tokens_per_second": 42.4
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.292,
+      "tokens_per_second": 42.3
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.358,
+      "tokens_per_second": 41.1
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.251,
+      "tokens_per_second": 43.1
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.314,
+      "tokens_per_second": 41.9
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.312,
+      "tokens_per_second": 42.0
+    },
+    {
+      "backend": "g5g",
+      "label": "vLLM on EC2 g5g (Graviton2 + T4G)",
+      "text": "The ocean, a vast and enigmatic expanse, covers over seventy percent of our planet, a realm of breathtaking beauty and profound mystery. From the sun-drenched surface teeming with vibrant marine life to the crushing depths where undiscovered creatures thrive, it is a dynamic force that shapes our climate, regulates our ecosystems, and inspires awe in its endless depths. The rhythmic sound of its waves and the sheer scale of its power remind us of the immense, untamed beauty that surrounds us.",
+      "completion_tokens": 97,
+      "seconds": 2.388,
+      "tokens_per_second": 40.6
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 0.894,
+      "tokens_per_second": 87.2
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 0.851,
+      "tokens_per_second": 91.6
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 0.875,
+      "tokens_per_second": 89.2
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 0.943,
+      "tokens_per_second": 82.7
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 1.01,
+      "tokens_per_second": 77.2
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 0.944,
+      "tokens_per_second": 82.6
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 0.958,
+      "tokens_per_second": 81.4
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 0.958,
+      "tokens_per_second": 81.4
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 1.123,
+      "tokens_per_second": 69.5
+    },
+    {
+      "backend": "sagemaker",
+      "label": "SageMaker endpoint (vLLM, L4)",
+      "text": "The ocean is a vast, mysterious expanse of water that covers more than seventy percent of our planet. Its depths hold a breathtaking diversity of life, from microscopic organisms to colossal whales, and its rhythmic tides have shaped coastlines and cultures for millennia. The ocean's power is both awe-inspiring and humbling, a source of endless mystery that continues to fascinate scientists and explorers alike.",
+      "completion_tokens": 78,
+      "seconds": 1.09,
+      "tokens_per_second": 71.5
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.95,
+      "tokens_per_second": 31.9
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.596,
+      "tokens_per_second": 36.2
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.635,
+      "tokens_per_second": 35.7
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.669,
+      "tokens_per_second": 35.2
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.71,
+      "tokens_per_second": 34.7
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.772,
+      "tokens_per_second": 33.9
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.622,
+      "tokens_per_second": 35.8
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.764,
+      "tokens_per_second": 34.0
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.626,
+      "tokens_per_second": 35.8
+    },
+    {
+      "backend": "inf2",
+      "label": "Inferentia2 (inf2, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.686,
+      "tokens_per_second": 35.0
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.804,
+      "tokens_per_second": 33.5
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.778,
+      "tokens_per_second": 33.8
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.664,
+      "tokens_per_second": 35.3
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.811,
+      "tokens_per_second": 33.4
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.691,
+      "tokens_per_second": 34.9
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.691,
+      "tokens_per_second": 34.9
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.674,
+      "tokens_per_second": 35.2
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.72,
+      "tokens_per_second": 34.6
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.686,
+      "tokens_per_second": 35.0
+    },
+    {
+      "backend": "trn1",
+      "label": "Trainium (trn1, hand-ported)",
+      "text": "The ocean is a vast, mesmerizing expanse of deep blue, covering over seven-tenths of our planet. It is a realm of incredible biodiversity, teeming with mysterious creatures ranging from microscopic plank to colossal whales. The ocean not only regulates our climate and produces the oxygen we breathe but also holds untold secrets, from uncharted depths to ancient geological formations. Its rhythmic waves offer a constant, soothing presence, reminding us of the immense, powerful, and beautiful natural force that surrounds us.",
+      "completion_tokens": 94,
+      "seconds": 2.761,
+      "tokens_per_second": 34.1
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Prompt: 'Write a short paragraph about the ocean.', max_tokens=100, 10 repeats per backend
+
+backend     median s  median tok/s  tok/s range     tokens
+bedrock        1.248          80.2    66.9-103.0    100-100
+g6             0.873         114.7   101.5-129.9    100-100
+g5g            2.313          42.0    40.4-43.1     97-97
+sagemaker      0.951          82.0    69.5-91.6     78-78
+inf2           2.678          35.1    31.9-36.2     94-94
+trn1           2.705          34.8    33.4-35.3     94-94
